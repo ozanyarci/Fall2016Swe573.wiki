@@ -39,3 +39,13 @@ BMI = Mass(kg) / Height(m) * Height(m)
 2.8. The system shall show the trend of nutritional and energy output for a given interval.
 
 2.9. The system shall be developed using Tomcat/Java
+
+#Mockups
+
+* Login Page
+
+![Login](http://s8.postimg.org/km1d4xn8l/login.png)
+
+* Profile Page
+
+![Profile](https://s6.postimg.org/po40yc73l/profile.png)
