@@ -48,9 +48,9 @@ BMI = Mass(kg) / Height(m) * Height(m)
 
 * Home Page
 
-![Home](https://s6.postimg.org/4fqcgwsmp/home.png)
+![Home](https://s6.postimg.org/8enjzqh9t/home.png)
 
 * Profile Page
 
-![Profile](https://s6.postimg.org/gvn2anlyp/profile.png)
+![Profile](https://s6.postimg.org/wjo9hg1kh/profile.png)
 
