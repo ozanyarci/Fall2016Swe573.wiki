@@ -62,3 +62,11 @@ BMI = Mass(kg) / Height(m) * Height(m)
 
 ![MyFoods](https://s6.postimg.org/gxb8so8vl/My_Foods.png)
 
+* My Foods Detail
+
+![MyFoodsDetail](https://s6.postimg.org/ui6m5je29/My_Foods_Detail.png)
+
+* New Eaten Item
+
+![NewEatenItem](https://s6.postimg.org/ng8ojcagh/New_Eaten_Item.png)
+
