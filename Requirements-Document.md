@@ -64,7 +64,7 @@ BMI = Mass(kg) / Height(m) * Height(m)
 
 * Progress Chart
 
-![ProggressChart](https://s6.postimg.org/810goqi9d/progress_chart.png)
+![ProggressChart](https://s15.postimg.org/6z9wteo6z/progress_chart.png)
 
 * My Foods
 
@@ -72,13 +72,21 @@ BMI = Mass(kg) / Height(m) * Height(m)
 
 * My Foods Detail
 
-![MyFoodsDetail](https://s6.postimg.org/ui6m5je29/My_Foods_Detail.png)
+![MyFoodsDetail](https://s9.postimg.org/t31pdesa7/My_Foods_Detail.png)
 
 * New Eaten Item
 
-![NewEatenItem](https://s6.postimg.org/ng8ojcagh/New_Eaten_Item.png)
+![NewEatenItem](https://s10.postimg.org/qssmxmzw9/New_Eaten_Item.png)
 
 * New Sport
 
 ![NewSport](https://s6.postimg.org/51y5fcy5t/New_sport.png)
+
+* Daily Summary
+
+![DailySummary](https://s11.postimg.org/ovs3j65vn/Daily_Summary.png)
+
+* Egg
+
+![Egg](https://s9.postimg.org/suvlmn90v/Egg.png)
 
