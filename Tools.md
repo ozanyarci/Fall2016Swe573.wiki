@@ -2,7 +2,7 @@
 
 ###Project Libre
 
-I used project libre for time management and project planning. You can it from [here](http://www.projectlibre.com/)
+I used project libre for time management and project planning. You can get it from [here](http://www.projectlibre.com/)
 
 ###Balsamiq
 
