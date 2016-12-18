@@ -18,9 +18,7 @@ Helpful IDE for configuring and developing Spring-boot projects.
 
 Easy MySQL tool to create database tables and query data.
 
-###Java 8
-
-The latest JDK.
+###Java 7.0.55
 
 ###Tomcat
 
